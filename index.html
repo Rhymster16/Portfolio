@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Rishab Verma | Interactive Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="bg-grid" aria-hidden="true"></div>
+
+    <header class="hero section" id="home">
+      <div class="hero-left">
+        <p class="tag">Portfolio | Data + AI + Creative</p>
+        <h1>
+          Hey, I'm <span>Rishab Verma</span>.<br />
+          I build insights, interfaces, and ideas that move.
+        </h1>
+        <p class="intro">
+          Final-year CS student blending data analytics, SEO, AI prompting, and frontend storytelling.
+          This is my dynamic portfolio — built to feel alive, like my work.
+        </p>
+        <div class="cta-row">
+          <a class="btn primary" href="#chatbot">Talk to AI-Me</a>
+          <a class="btn ghost" href="#resume-grid">Explore Skills</a>
+        </div>
+      </div>
+
+      <div class="hero-right">
+        <div class="photo-card">
+          <div class="photo-placeholder">
+            <span>📷</span>
+            <p>Your Photo Here</p>
+          </div>
+          <p class="photo-note">Drop your profile image in <code>assets/profile.jpg</code> later.</p>
+        </div>
+      </div>
+    </header>
+
+    <section class="section" id="market">
+      <div class="section-title-row">
+        <h2>My Growth, Market-Style</h2>
+        <p>Stock-inspired visual trend of my skill momentum.</p>
+      </div>
+      <div class="chart-wrap">
+        <canvas id="stockChart" aria-label="Skills growth stock graph" role="img"></canvas>
+      </div>
+      <div class="ticker">
+        <span>SEO ▲ +22%</span>
+        <span>Data Analytics ▲ +31%</span>
+        <span>AI Prompting ▲ +40%</span>
+        <span>Frontend UX ▲ +28%</span>
+      </div>
+    </section>
+
+    <section class="section" id="resume-grid">
+      <div class="section-title-row">
+        <h2>Skill Resumes</h2>
+        <p>Different versions of me, one mission: build impact.</p>
+      </div>
+
+      <div class="cards-grid">
+        <article class="skill-card">
+          <h3>Data Analyst Mode</h3>
+          <p>I turn messy datasets into sharp decisions through dashboards and storytelling.</p>
+          <ul>
+            <li>Python, Pandas, NumPy</li>
+            <li>Power BI, Excel, SQL</li>
+            <li>Visualization + Statistics</li>
+          </ul>
+        </article>
+
+        <article class="skill-card">
+          <h3>AI / Prompt Engineer Mode</h3>
+          <p>I craft reliable prompts and optimize LLM behavior for practical outcomes.</p>
+          <ul>
+            <li>LLM Prompting</li>
+            <li>NLP basics + tooling</li>
+            <li>Workflow optimization</li>
+          </ul>
+        </article>
+
+        <article class="skill-card">
+          <h3>Frontend Builder Mode</h3>
+          <p>I create responsive, interactive interfaces with modern UI/UX focus.</p>
+          <ul>
+            <li>HTML, CSS, JavaScript</li>
+            <li>Responsive design</li>
+            <li>User-first interaction</li>
+          </ul>
+        </article>
+
+        <article class="skill-card">
+          <h3>SEO Strategist Mode</h3>
+          <p>I increase discoverability using keyword strategy and technical optimization.</p>
+          <ul>
+            <li>On-page & technical SEO</li>
+            <li>Content optimization</li>
+            <li>Performance tracking</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="section links" id="links">
+      <div class="section-title-row">
+        <h2>Attached Links</h2>
+      </div>
+      <div class="link-list">
+        <a href="https://github.com/Rhymster16" target="_blank" rel="noreferrer noopener">GitHub</a>
+        <a href="https://claude.ai/public/artifacts/afde1726-7847-46cb-aecf-c66a83b8b8b9" target="_blank" rel="noreferrer noopener">Claude Artifact Resume</a>
+        <a href="https://www.linkedin.com/in/rishab-verma-977970238" target="_blank" rel="noreferrer noopener">LinkedIn</a>
+        <a href="https://drive.google.com/drive/folders/1_huomHVOI9MAeVhcJCWkoo2UFCRiuIf2?usp=drive_link" target="_blank" rel="noreferrer noopener">Drive Portfolio Folder</a>
+      </div>
+    </section>
+
+    <section class="section" id="chatbot">
+      <div class="section-title-row">
+        <h2>AI Chatbot (Talks like me)</h2>
+        <p>Ask about skills, projects, internships, or collaboration.</p>
+      </div>
+
+      <div class="chat-shell">
+        <div class="chat-log" id="chatLog" aria-live="polite"></div>
+        <form id="chatForm" class="chat-form">
+          <input
+            id="chatInput"
+            type="text"
+            placeholder="Ask: 'What can you build?'"
+            autocomplete="off"
+            required
+          />
+          <button type="submit">Send</button>
+        </form>
+      </div>
+    </section>
+
+    <footer class="section footer">
+      <p>Built by Rishab Verma • Interactive Portfolio 2026</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
